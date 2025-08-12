@@ -1,0 +1,101 @@
+.container.main {
+    display:flex;
+    flex-direction:column;
+    height:1024px;
+}
+
+.containerone{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex: 0 0 1;
+    height:72px;
+}
+
+.containertwo {
+    display:flex;
+    flex:1;
+    justify-content:center;
+    align-items:center;
+}
+
+.containerthree {
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    justify-content:space-evenly;
+    align-items:center;
+}
+
+.containerfour {
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.containerfive {
+    display:flex;
+    flex:1;
+    justify-content:center;
+    align-items:center;
+    margin-left:72px;
+    margin-right:72px;
+}
+
+.containersix {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:72px;
+}
+
+.sub-cont-one {
+    width:300px;
+}
+
+.sub-cont-two {
+    display:flex;
+}
+
+.ph div {
+    text-align:center;
+}
+
+.containerfour div {
+    width:300px;
+    text-align:center;
+}
+
+#exception {
+    text-align:right;
+}
+
+.signupcont {
+    width:750px;
+    padding:32px;
+    display:flex;
+    justify-content:space-between;
+    flex:1;
+}
+
+ul {
+    list-style-type: none;
+    display:flex;
+}
+
+button {
+    align-self:center;
+}
+
+li {
+    margin-left:8px;
+    margin-right:8px;
+}
+
+
+
+h2 {
+    margin: 5px;
+}
